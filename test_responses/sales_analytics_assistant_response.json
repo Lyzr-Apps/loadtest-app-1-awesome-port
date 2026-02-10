@@ -1,0 +1,33 @@
+{
+  "agent_name": "Sales Analytics Assistant",
+  "agent_id": "698ac7805c8f132495d57967",
+  "test_input": "Analyze our Q4 sales performance. We had $2.4M in revenue, 340 deals closed, average deal size of $7,058, win rate of 34%, and pipeline velocity of 45 days. Compare this to Q3 where we had $1.9M revenue, 290 deals, $6,552 average deal size, 31% win rate, and 52 day pipeline velocity.",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "The Q4 sales performance showed significant improvements across key metrics compared to Q3.",
+      "data": {
+        "key_insights": "Revenue increased by $500K (26.3%), with 50 more deals closed, and the average deal size increased by $506 (7.7%). The win rate improved by 3 percentage points to 34%. Pipeline velocity decreased by 7 days, indicating a quicker sales cycle.",
+        "trends": "From Q3 to Q4, revenue grew by 26.3%, while the number of deals increased by 17.2%. The average deal size improved by 7.7%, and the win rate also increased to 34% from 31%. The pipeline velocity accelerated, reducing the time to close from 52 days to 45 days.",
+        "recommendations": "To build on this success, focus on maintaining the shorter pipeline velocity and continue improving the win rate. Analyze what contributed to the increase in deal size and replicate those strategies. Consider optimizing resource allocation to prioritize higher-value opportunities reflected in the increased average deal size.",
+        "forecast": "If the current growth trends continue, you can project approximately a 23% revenue increase in Q1, potentially reaching around $2.95M, assuming similar market conditions and sales strategies.",
+        "metrics_referenced": "Revenue, number of deals, average deal size, win rate, pipeline velocity"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Analytics Assistant",
+      "timestamp": "2023-10-25T14:30:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.key_insights": "string",
+    "result.data.trends": "string",
+    "result.data.recommendations": "string",
+    "result.data.forecast": "string",
+    "result.data.metrics_referenced": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00.000Z"
+}

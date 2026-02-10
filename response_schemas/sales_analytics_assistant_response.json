@@ -1,0 +1,60 @@
+{
+  "agent_name": "Sales Analytics Assistant",
+  "agent_id": "698ac7805c8f132495d57967",
+  "agent_purpose": "Sales analytics assistant that analyzes data, generates insights, identifies trends, forecasts performance",
+  "description": "An intelligent sales analytics assistant that analyzes sales data, generates insights, identifies trends, forecasts performance, and provides actionable recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "key_insights": "string",
+        "trends": "string",
+        "recommendations": "string",
+        "forecast": "string",
+        "metrics_referenced": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "An analysis of quarterly sales performance reveals both strengths and areas for improvement.",
+      "data": {
+        "key_insights": "The sales team achieved a 10% increase in revenue QoQ, with a notable improvement in the conversion rate from 15% to 18%.",
+        "trends": "There is a positive trend in pipeline velocity, increasing from 45 to 50 days, indicating faster deal closures. However, churn rate has slightly increased from 5% to 6%.",
+        "recommendations": "Focus on strategies to minimize churn by enhancing customer experience and support. Invest in training to sustain conversion rate improvements.",
+        "forecast": "Based on current performance, a projected revenue growth of 8% is expected for the next quarter.",
+        "metrics_referenced": "Revenue, conversion rate, pipeline velocity, churn rate"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Analytics Assistant",
+      "timestamp": "2023-10-05T14:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T05:53:23.439625",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "An analysis of quarterly sales performance reveals both strengths and areas for improvement.",
+      "data": {
+        "key_insights": "The sales team achieved a 10% increase in revenue QoQ, with a notable improvement in the conversion rate from 15% to 18%.",
+        "trends": "There is a positive trend in pipeline velocity, increasing from 45 to 50 days, indicating faster deal closures. However, churn rate has slightly increased from 5% to 6%.",
+        "recommendations": "Focus on strategies to minimize churn by enhancing customer experience and support. Invest in training to sustain conversion rate improvements.",
+        "forecast": "Based on current performance, a projected revenue growth of 8% is expected for the next quarter.",
+        "metrics_referenced": "Revenue, conversion rate, pipeline velocity, churn rate"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Analytics Assistant",
+      "timestamp": "2023-10-05T14:30:00Z"
+    }
+  }
+}

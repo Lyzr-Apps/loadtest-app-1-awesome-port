@@ -1,0 +1,57 @@
+{
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+      {"id": "sales_analytics_agent", "type": "Agent", "label": "Sales Analytics Assistant", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "Analytics Response", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "sales_analytics_agent"},
+      {"source": "sales_analytics_agent", "target": "output_node"}
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "698ac7805c8f132495d57967",
+      "name": "Sales Analytics Assistant",
+      "description": "An intelligent sales analytics assistant that analyzes sales data, generates insights, identifies trends, forecasts performance, and provides actionable recommendations — like Codeium but for sales data",
+      "model": "gpt-4o",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "agent_type": "TEXT",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "tool_configs": [],
+      "managed_agents": [],
+      "response_schema": "response_schemas/sales_analytics_assistant_response.json"
+    }
+  ],
+  "agent_ids": ["698ac7805c8f132495d57967"],
+  "test_results": {
+    "tested_at": "2026-02-10T00:00:00.000Z",
+    "all_passed": true,
+    "agents_tested": 1,
+    "agents_passed": 1,
+    "agents_failed": 0,
+    "results": [
+      {
+        "agent_name": "Sales Analytics Assistant",
+        "agent_id": "698ac7805c8f132495d57967",
+        "status": "passed",
+        "response_file": "test_responses/sales_analytics_assistant_response.json",
+        "schema_file": "response_schemas/sales_analytics_assistant_response.json",
+        "field_types": {
+          "result.summary": "string",
+          "result.data": "object",
+          "result.data.key_insights": "string",
+          "result.data.trends": "string",
+          "result.data.recommendations": "string",
+          "result.data.forecast": "string",
+          "result.data.metrics_referenced": "string"
+        }
+      }
+    ]
+  }
+}
